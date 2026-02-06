@@ -1,0 +1,13 @@
+{
+    "ink": 0,
+    "hardwareVersion": 2,
+    "firmwareVersion": 2,
+    "cash": {
+        "100": 4,
+        "200": 6,
+        "50": 10,
+        "20": 21,
+        "10": 35
+    },
+    "receiptPaper": 0
+}
